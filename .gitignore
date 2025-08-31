@@ -37,4 +37,3 @@ next-env.d.ts
 # cloudflare
 .wrangler/
 .dev.vars
-wrangler.toml

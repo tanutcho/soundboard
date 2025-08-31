@@ -1,0 +1,26 @@
+name = "soundboard-app"
+main = "./.next/standalone/soundboard-app/server.js"
+compatibility_date = "2024-01-01"
+
+[build]
+command = "npm run build"
+
+[[kv_namespaces]]
+binding = "SOUNDBOARD_KV"
+id = "96f9a272e2a446c5b87766a7bf3b92f1"
+preview_id = "2ec8951a303d4a44a81ac5aa2979de2b"
+
+[[r2_buckets]]
+binding = "SOUNDBOARD_R2"
+bucket_name = "soundboard-audio"
+preview_bucket_name = "soundboard-audio-preview"
+
+[env.production]
+vars = { NODE_ENV = "production" }
+
+[site]
+bucket = "./.next/static"
+
+[[routes]]
+pattern = "/*"
+zone_name = "soundboard.dnapz.com"
